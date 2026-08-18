@@ -4,8 +4,8 @@ import joblib
 import numpy as np
 
 # 1. Load the saved model and scaler (The Brain)
-model = joblib.load('music_model.pkl')
-scaler = joblib.load('scaler.pkl')
+model = joblib.load('music_model_v3.pkl')
+scaler = joblib.load('scaler_v4.pkl')
 
 # 2. Setup the Web Interface (The Face)
 st.set_page_config(page_title="Music Hit Predictor", page_icon="🎵")
